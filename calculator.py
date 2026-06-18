@@ -1,13 +1,9 @@
 def add(x,y):
     return x+y
-
-
 def sub(x, y):
     return x-y
-
 def mul(x,y):
     return x*y
-
 def div(x,y):
     if y == 0:
         return "Error! Division by zero not allowed."
@@ -38,13 +34,10 @@ while True:
             print(f"{num1} / {num2} = {div(num1, num2)}")
     
 
-
     next_calculation =input("Do you want to perform another calculation) (yes/no)")
     if next_calculation.lower() != 'yes':
         break
 
-
 print("Exiting Calculator. Goodbye!")
-
 
 calculator()
